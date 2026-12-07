@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0090-subsets-ii) |
 | [0204-count-primes](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0204-count-primes) |
+| [0239-sliding-window-maximum](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0287-find-the-duplicate-number) |
 | [0496-next-greater-element-i](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0496-next-greater-element-i) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0239-sliding-window-maximum) |
 | [0567-permutation-in-string](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0567-permutation-in-string) |
 ## Math
 |  |
@@ -237,8 +239,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0084-largest-rectangle-in-histogram) |
+| [0239-sliding-window-maximum](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0239-sliding-window-maximum) |
 ## Queue
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0225-implement-stack-using-queues) |
+| [0239-sliding-window-maximum](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0239-sliding-window-maximum) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
