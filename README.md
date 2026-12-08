@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0090-subsets-ii) |
+| [0134-gas-station](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0134-gas-station) |
 | [0204-count-primes](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0204-count-primes) |
 | [0239-sliding-window-maximum](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0240-search-a-2d-matrix-ii) |
@@ -253,4 +254,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0239-sliding-window-maximum) |
+## Greedy
+|  |
+| ------- |
+| [0134-gas-station](https://github.com/shivamsingh8701/DSA-in-c-/tree/master/0134-gas-station) |
 <!---LeetCode Topics End-->
