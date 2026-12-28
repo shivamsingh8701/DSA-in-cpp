@@ -43,7 +43,7 @@ public:
         // string path = root->val;
 
         // CORRECT:
-        if (root == NULL) return ans;
+        // if (root == NULL) return ans;
 
         string path = to_string(root->val);
 
